@@ -6,14 +6,13 @@ keep_vars = true
 [observability]
 enabled = true
 
-#[[d1_databases]]
-#binding = "db"			# D1 binding name; do not change
-#database_name = ""		# D1 database name
-#database_id = ""		# D1 database id
+[[d1_databases]]
+binding = "db"			# D1 binding name; do not change
+database_id = "58d3efad-93f1-4e42-85a6-7ab138e3c30c"
 
-#[[kv_namespaces]]
-#binding = "kv"			# KV binding name; do not change
-#id = ""					# KV namespace id
+[[kv_namespaces]]
+binding = "kv"			# KV binding name; do not change
+id = "7f781af842c748d4bc887ac800bc5320"
 
 #[[r2_buckets]]
 #binding = "r2"			# R2 binding name; do not change
@@ -50,10 +49,10 @@ new_sqlite_classes = ["MailHub"]
 #ai_model = ""			# AI model; defaults to @cf/meta/llama-3.1-8b-instruct-fast
 #analysis_cache = false			# Enable analytics cache
 #orm_log = false			# SQL logging
-#domain = []				# Mail domains; multiple allowed, e.g. ["example1.com","example2.com"]
-#admin = ""					# Admin email, e.g. admin@example.com
+domain = ["atlasfield.top"]
+admin = "admin@atlasfield.top"
 #password = ""				# Admin password; used on init if the admin user does not exist
-#jwt_secret = ""			# JWT secret; any random string
+jwt_secret = "请替换成你的新随机密钥"
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
